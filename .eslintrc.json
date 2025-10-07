@@ -1,0 +1,73 @@
+{
+    "env": {
+        "browser": true,
+        "es2021": true,
+        "jest": true
+    },
+    "extends": [
+        "airbnb-base"
+    ],
+    "parserOptions": {
+        "ecmaVersion": "latest"
+    },
+    "ignorePatterns": ["**/tests/*.js"],
+    "rules": {
+        "no-console" : 0,
+        "linebreak-style": 0,
+        "camelcase": 1,
+        "no-continue":"off",
+        "import/newline-after-import": "off",
+        "consistent-return": "off",
+        "no-shadow": 1,
+        "indent": ["error", 4],
+        "no-tabs": ["error", { "allowIndentationTabs": true }],
+        "no-mixed-spaces-and-tabs": "error",
+        "class-methods-use-this":0,
+        "no-else-return":0,
+        "comma-dangle":0,
+        "no-unused-vars":2,
+        "object-shorthand":"off",
+        "prefer-destructuring":"off",
+        "prefer-template":0,
+        "max-len":"off",
+        "lines-between-class-members":"off",
+        "no-param-reassign":0,
+        "dot-notation":"off",
+        "no-undef":1,
+        "no-plusplus":0,
+        "operator-linebreak":"off",
+        "no-const-assign":0,
+        "operator-assignment":"off",
+        "no-await-in-loop":0,
+        "no-useless-concat":2,
+        "no-lonely-if": 2,
+        "object-property-newline":"off",
+        "no-loop-func": 1,
+        "prefer-const" : 0,
+        "func-names":"off",
+        "prefer-arrow-callback":"off",
+        "no-underscore-dangle":0,
+        "padded-blocks":"off",
+        "no-unused-expressions": 2,
+        "key-spacing": 2,
+        "quote-props": [0, "always"],
+        "new-cap":0,
+        "new-parens":"off",
+        "eqeqeq" : 0,
+        "no-restricted-syntax": [
+            "error",
+            {
+                "selector": "ForInStatement",
+                "message": "for..in loops iterate over the entire prototype chain, which is virtually never what you want. Use Object.{keys,values,entries}, and iterate over the resulting array."
+            },
+            {
+                "selector": "LabeledStatement",
+                "message": "Labels are a form of GOTO; using them makes code confusing and hard to maintain and understand."
+            },
+            {
+                "selector": "WithStatement",
+                "message": "`with` is disallowed in strict mode because it makes code impossible to predict and optimize."
+            }
+        ]
+    }
+}

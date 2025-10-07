@@ -1,0 +1,14 @@
+service: TurfoBackend
+provider:
+  name: aws
+  stage: ${opt:stage}
+  region: us-east-1
+  profile: hari
+  runtime: nodejs18.x
+  timeout: 180
+functions:
+  app:
+    handler: server.handler
+    events:
+      - http: ANY /
+      - http: 'ANY {proxy+}'
